@@ -262,6 +262,12 @@ lower for underrepresented locations. This is a structural limitation of the sou
 rather than a bug — surfaced here rather than hidden, since it's a legitimate boundary on
 what the model can be trusted to do.
 
+## Team Members
+
+- Ahmed Fawzy Elsayed Elsayed
+- Hatem Fawzy  Elsayed Elsayed
+- Ahmed Kamal Mohamed Kamel
+
 ## Screenshots
 
 ![Valuation form](docs/screenshot-form.png)
