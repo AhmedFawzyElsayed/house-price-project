@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+frontend/dist/
+
+# Env files
+.env
+*.env.local
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw dataset - large, download it yourself (see README, Phase 1)
+notebooks/data/*.csv
+
+# OS
+.DS_Store
