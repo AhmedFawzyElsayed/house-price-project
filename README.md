@@ -213,7 +213,7 @@ small/rare cities like Rajahmundry which only has 90 listings in the whole datas
 ## Running it locally
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/AhmedFawzyElsayed/house-price-project.git
 cd house-price-project
 # follow Backend setup and Frontend setup above, in two separate terminals
 ```
