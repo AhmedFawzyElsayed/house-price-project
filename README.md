@@ -203,8 +203,6 @@ small/rare cities like Rajahmundry which only has 90 listings in the whole datas
 * [Ahmed Fawzy Elsayed Elsayed](https://github.com/AhmedFawzyElsayed)
 * [Hatem Fawzy Elsayed Elsayed](https://github.com/hatemfawzy28sharkasy-source)
 * [Ahmed Kamal Ahmed Mohamed Kamel](https://github.com/ahmedkamalmalatawy-dev)
-* [Ibrahim Hussein Abdel Mohsen](https://github.com/EbrahimHusseinAbdelMohsen)
-
 
 ## Screenshots
 
